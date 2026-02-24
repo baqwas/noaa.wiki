@@ -1,4 +1,27 @@
-Welcome to the wiki!
+# Welcome to the wiki! 
+
+> An **Integrated NOAA & NASA Data Processing Pipeline** > Harnessing GOES, NWS, and GHCND data for regional monitoring and land-use analysis.
+
+***
+
+## 📖 Introduction
+
+Welcome to the core documentation for the NOAA/NASA Unified Pipeline. This project automates the ingestion, processing, and visualization of environmental data. Whether you are tracking North Texas rainfall trends or monitoring satellite imagery from the DSCOVR EPIC mission, this repository provides the robust infrastructure to do so. 
+
+## 🏗️ System Architecture
+
+The system is divided into three primary functional tiers: 
+* 🌊 **Weather**: Rainfall bulk synchronization and historical trend analysis. 
+* 📡 **Satellite**: Ingestion of GOES-East/West, DSCOVR EPIC, and NASA GIBS imagery. 
+* 🌱 **Terran**: Biosphere monitoring including NDVI vegetation and Land Surface Temperature (LST). 
+
+Module | Icon | Description
+-- | -- | --
+Rainfall Sync | 🌧️ | Bulk NOAA CDO ingestion with exponential backoff.
+Texas Alerts | ⚠️ | NWS Alert aggregator with geofence-ready MQTT publishing.
+Terran Watch | 🌱 | Multi-county land-use and biosphere monitoring.
+GOES Fetcher | 🛰️ | ABI Full Disk and CONUS geocolor imagery retrieval.
+
 
 ```mermaid
 graph TD
