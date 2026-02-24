@@ -44,7 +44,7 @@ graph TD
     subgraph Delivery_Tier [📦 Delivery & Persistence]
         DB[(MariaDB: weather_db)]
         MQTT[[MQTT Broker: raspbari7]]
-        LOCAL_FS[Local Filesystem /home/reza/...]
+        LOCAL_FS[Local Filesystem /home/user/...]
     end
 
     %% Visualization
