@@ -1,6 +1,9 @@
 # 🛠️ Troubleshooting Key Performance Indicators
 
-## **Objective**: Restore the suite to ✅ ACHIEVED status by identifying failures in Ingest, Render, or Cleanup.
+## **Objective**: 
+
+Restore the suite to ✅ ACHIEVED status by identifying failures in Ingest, Render, or Cleanup.
+
 ## Phase 1: Environment & Dependency Audit
 
 Before checking data, ensure the "Plumbing" is intact.
