@@ -78,4 +78,4 @@ Texas Alerts | ⚠️ | NWS Alert aggregator with geofence-ready MQTT publishing
 Terran Watch | 🌱 | Multi-county land-use and biosphere monitoring.
 GOES Fetcher | 🛰️ | ABI Full Disk and CONUS geocolor imagery retrieval.
 
-### Troubleshooting Checklist
+### [Troubleshooting Checklist]()
