@@ -16,3 +16,4 @@
     📜 Maintenance
         [🔄 Automation (Crontab)](https://www.google.com/search?q=Crontab-Guide)
         [🪵 Log Management](https://www.google.com/search?q=Log-Management)
+        [🔍 Troubleshooting](https://github.com/baqwas/noaa/wiki/TroubleshootingKPI)
