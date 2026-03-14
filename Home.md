@@ -1,6 +1,6 @@
 # Welcome to the wiki! 
 
-> An **Integrated NOAA & NASA Data Processing Pipeline** > Harnessing GOES, NWS, and GHCND data for regional monitoring and land-use analysis.
+> An **Integrated NOAA & NASA Data Processing Pipeline** > Harnessing GIBS, GOES, Landsat, NWS, and GHCND data for regional monitoring and land-use observations.
 
 ***
 
@@ -78,3 +78,4 @@ Texas Alerts | ⚠️ | NWS Alert aggregator with geofence-ready MQTT publishing
 Terran Watch | 🌱 | Multi-county land-use and biosphere monitoring.
 GOES Fetcher | 🛰️ | ABI Full Disk and CONUS geocolor imagery retrieval.
 
+### Troubleshooting Checklist
