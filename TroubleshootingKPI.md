@@ -70,11 +70,11 @@ Since the GOES pipeline is currently "two steps back," use this specific sub-che
 
 📈 Improving Productivity with the Suite
 
-To avoid the "looking over your shoulder" feeling, adopt these three Golden Rules when requesting updates:
+To avoid the "_looking over your shoulder_" feeling, adopt these three Golden Rules when requesting updates:
 
 Rule | Action
 --- | ---
-**Log First** | Always paste the last 5 lines of the relevant .log file before asking for a fix.
+**Log First** | Always paste the last 5 lines of the relevant .log file before asking for a fix. 
 **T-1 Enforcement** | Explicitly state: "_Ensure this script only targets files from yesterday (T-1) to avoid multi-day bloat._"
-_Backward-Compat Check_ | Before applying a core_service.py update, ask: "Will this break my existing class-based fetchers?"
+**Backward-Compat Check** | Before applying a `core_service.py` update, ask: "_Will this break my existing class-based fetchers?_"
 
